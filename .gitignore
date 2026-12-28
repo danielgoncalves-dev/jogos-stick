@@ -1,0 +1,13 @@
+# JOGOS NUNCA ENTRAM NO GIT
+mega-drive/*
+!mega-drive/.gitkeep
+super-nintendo/*
+!super-nintendo/.gitkeep
+*.zip
+*.7z
+*.rar
+*.bin
+*.sfc
+*.smc
+*.img
+backup/
